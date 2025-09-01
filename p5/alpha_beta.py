@@ -23,6 +23,6 @@ def alpha_beta(d,idx,ismax,v,alpha,beta):
         return best
     
 values = [3, 5, 2, 9, 12, 5, 23, 23]
-# Start the Min-Max algorithm
+
 result = alpha_beta(0, 0, True, values, float('-inf'), float('inf'))
 print("The optimal value is:", result)
